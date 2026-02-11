@@ -1,0 +1,73 @@
+<main>
+  <!-- SECTION HERO -->
+  <section id="section-banner">
+    <div
+      id="carouselExampleAutoplaying"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="banner-overlay">
+            <h1>SUA JORNADA GAMER<br />COMEÇA AQUI</h1>
+            <button
+              class="btn-banner"
+              onclick="
+                document
+                  .getElementById('section-cards')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              VER OFERTAS
+            </button>
+          </div>
+
+          <img
+            src="./assets/img/edit2.jpg"
+            class="d-block w-100"
+            alt="Promoção de um jogo"
+          />
+        </div>
+
+        <div class="carousel-item">
+          <div class="banner-overlay">
+            <h1>SUA JORNADA GAMER<br />COMEÇA AQUI</h1>
+            <button
+              class="btn-banner"
+              onclick="
+                document
+                  .getElementById('section-cards')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              VER OFERTAS
+            </button>
+          </div>
+
+          <img
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Z2FtaW5nJTIwY29udGV4dHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=800&q=60"
+            class="d-block w-100"
+            alt="Promoção de um jogo"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION CARDS -->
+  <h2>Destaques</h2>
+  <div class="products">
+    <section class="products-grid" id="section-cards">
+      <mat-card class="product-card" *ngFor="let product of products">
+        <img mat-card-image [src]="product.image" />
+        <h3>{{ product.name }}</h3>
+        <br />
+        <p class="price">R$ {{ product.price }}</p>
+
+        <mat-card-actions>
+          <button mat-raised-button color="warn">Comprar</button>
+        </mat-card-actions>
+      </mat-card>
+    </section>
+  </div>
+</main>
