@@ -1,0 +1,97 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "ASUS Dual GeForce RTX 4060",
+      "image": "assets/img/rtx4060.png",
+      "price": 2449.99,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 2,
+      "name": "G.Skill Mechanical Keyboard 4061",
+      "image": "assets/img/teclado.webp",
+      "price": 2608.83,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 3,
+      "name": "Mouse Acer AXR Technology",
+      "image": "assets/img/mouse.jpg",
+      "price": 422,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 4,
+      "name": "Wireless Headphone Mockup 4061",
+      "image": "assets/img/headphone.jpg",
+      "price": 2275,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 5,
+      "name": "ASUS Dual GeForce RTX 4060",
+      "image": "assets/img/rtx4060.png",
+      "price": 2449.99,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 6,
+      "name": "ASUS Dual GeForce RTX 4060",
+      "image": "assets/img/rtx4060.png",
+      "price": 2449.99,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 7,
+      "name": "ASUS Dual GeForce RTX 4060",
+      "image": "assets/img/rtx4060.png",
+      "price": 2449.99,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 8,
+      "name": "ASUS Dual GeForce RTX 4060",
+      "image": "assets/img/rtx4060.png",
+      "price": 2449.99,
+      "description": "Lorem ipsum"
+    },
+    {
+      "id": 9,
+      "name": "Teste1",
+      "image": "",
+      "price": 24,
+      "description": ""
+    },
+    {
+      "name": "asd",
+      "image": "dasd",
+      "price": 1,
+      "description": "asdfghjklç",
+      "id": 10
+    },
+    {
+      "name": "TESTE",
+      "image": "",
+      "price": 150,
+      "description": "AGYSDAGSDUYA",
+      "id": 11
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "nome": "Admin",
+      "email": "admin@lojagames.com",
+      "senha": "admin123",
+      "isAdmin": true
+    },
+    {
+      "id": 2,
+      "nome": "Usuário Comum",
+      "email": "usuario@lojagames.com",
+      "senha": "usuario123",
+      "isAdmin": false
+    }
+  ]
+}
